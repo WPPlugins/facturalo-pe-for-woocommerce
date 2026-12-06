@@ -1,0 +1,25 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "facturalo/comprobante",
+	"version": "1.0.0",
+	"title": "Document information (Facturalo.pe)",
+	"category": "woocommerce",
+	"description": "Lets the customer choose boleta or factura and enter their DNI or RUC.",
+	"keywords": [ "woocommerce", "checkout", "facturalo", "sunat", "factura", "boleta" ],
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false,
+		"inserter": false,
+		"lock": false
+	},
+	"parent": [ "woocommerce/checkout-fields-block" ],
+	"attributes": {
+		"lock": {
+			"type": "object",
+			"default": { "move": true, "remove": true }
+		}
+	},
+	"textdomain": "facturalo-pe-for-woocommerce"
+}

@@ -1,0 +1,604 @@
+# Copyright (C) 2026 Facturalo.pe
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Facturalo.pe for WooCommerce 1.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/p\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T19:32:19+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: facturalo-pe-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: facturalo-pe-for-woocommerce.php
+msgid "Facturalo.pe for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: facturalo-pe-for-woocommerce.php
+msgid "https://docs.facturalo.pe/woocommerce"
+msgstr ""
+
+#. Author URI of the plugin
+#: facturalo-pe-for-woocommerce.php
+msgid "https://facturalo.pe"
+msgstr ""
+
+#. Description of the plugin
+#: facturalo-pe-for-woocommerce.php
+msgid "Issues Peruvian SUNAT electronic invoices and receipts (factura / boleta) through the Facturalo.pe API v3 when a WooCommerce order is completed. Adds the receipt-type choice and the DNI/RUC at checkout, and a document download link in the customer account."
+msgstr ""
+
+#. Author of the plugin
+#: facturalo-pe-for-woocommerce.php
+#: includes/class-facturalo-wc-emitter.php:414
+#: includes/class-facturalo-wc-settings-page.php:36
+#: includes/class-facturalo-wc-settings-page.php:37
+msgid "Facturalo.pe"
+msgstr ""
+
+#: facturalo-pe-for-woocommerce.php:134
+msgid "Facturalo.pe for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+
+#: facturalo-pe-for-woocommerce.php:146
+#: includes/class-facturalo-wc-settings-page.php:82
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: document number like F001-123.
+#: includes/class-facturalo-wc-account.php:64
+#, php-format
+msgid "Download document %s (PDF)"
+msgstr ""
+
+#: includes/class-facturalo-wc-account.php:66
+msgid "Download document (PDF)"
+msgstr ""
+
+#: includes/class-facturalo-wc-account.php:88
+msgid "Document (PDF)"
+msgstr ""
+
+#: includes/class-facturalo-wc-account.php:110
+msgid "Download your document:"
+msgstr ""
+
+#: includes/class-facturalo-wc-account.php:113
+msgid "Download your document (PDF)"
+msgstr ""
+
+#: includes/class-facturalo-wc-api-client.php:84
+msgid "No Facturalo.pe API key configured."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-facturalo-wc-api-client.php:121
+#, php-format
+msgid "Unexpected response from Facturalo.pe (HTTP %d)."
+msgstr ""
+
+#: includes/class-facturalo-wc-api-client.php:128
+msgid "Facturalo.pe API error."
+msgstr ""
+
+#: includes/class-facturalo-wc-checkout-fields.php:143
+msgid "Invalid value."
+msgstr ""
+
+#: includes/class-facturalo-wc-checkout-fields.php:232
+msgid "For a factura, the RUC is required and must have 11 digits."
+msgstr ""
+
+#: includes/class-facturalo-wc-checkout-fields.php:235
+msgid "For a factura, the business name is required."
+msgstr ""
+
+#: includes/class-facturalo-wc-checkout-fields.php:238
+msgid "For a factura, the fiscal address is required."
+msgstr ""
+
+#: includes/class-facturalo-wc-checkout-fields.php:241
+msgid "For a boleta, the DNI is required and must have 8 digits."
+msgstr ""
+
+#: includes/class-facturalo-wc-checkout-fields.php:303
+msgid "RUC (factura)"
+msgstr ""
+
+#: includes/class-facturalo-wc-checkout-fields.php:304
+msgid "DNI (boleta)"
+msgstr ""
+
+#: includes/class-facturalo-wc-checkout-fields.php:305
+msgid "Boleta - general public"
+msgstr ""
+
+#: includes/class-facturalo-wc-checkout-fields.php:309
+msgid "Facturalo.pe document"
+msgstr ""
+
+#: includes/class-facturalo-wc-document-builder.php:40
+msgid "The order has no billable line items."
+msgstr ""
+
+#. translators: %s: currency code.
+#: includes/class-facturalo-wc-document-builder.php:48
+#, php-format
+msgid "Facturalo.pe only supports PEN or USD. Order currency is %s."
+msgstr ""
+
+#: includes/class-facturalo-wc-document-builder.php:116
+msgid "A valid 11-digit RUC is required to issue a factura."
+msgstr ""
+
+#: includes/class-facturalo-wc-document-builder.php:127
+msgid "A fiscal address is required to issue a factura."
+msgstr ""
+
+#: includes/class-facturalo-wc-document-builder.php:142
+msgid "A valid 8-digit DNI is required."
+msgstr ""
+
+#: includes/class-facturalo-wc-document-builder.php:208
+msgid "Shipping"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:102
+#: includes/class-facturalo-wc-settings-page.php:59
+#: includes/class-facturalo-wc-settings-page.php:176
+msgid "You are not allowed to view this page."
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:124
+msgid "All environments"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:125
+#: includes/class-facturalo-wc-settings-page.php:71
+msgid "Test (Demo)"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:125
+#: includes/class-facturalo-wc-settings-page.php:71
+msgid "Production"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:129
+msgid "All statuses"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:134
+msgid "Filter"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:140
+msgid "Order"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:141
+msgid "Type"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:142
+msgid "Number"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:143
+#: includes/class-facturalo-wc-settings-page.php:216
+msgid "Environment"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:144
+msgid "SUNAT status"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:145
+msgid "Message"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:146
+msgid "Date"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:147
+msgid "Actions"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:154
+msgid "No documents found."
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:226
+msgid "Code"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:252
+msgid "Check status"
+msgstr ""
+
+#: includes/class-facturalo-wc-documents-page.php:269
+#: includes/class-facturalo-wc-emitter.php:496
+msgid "Invalid request."
+msgstr ""
+
+#. translators: 1: order number, 2: SUNAT state.
+#: includes/class-facturalo-wc-documents-page.php:280
+#, php-format
+msgid "Order #%1$s: %2$s"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:55
+msgid "Accepted by SUNAT"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:56
+msgid "In progress"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:57
+msgid "Rejected by SUNAT"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:58
+msgid "Emission error"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:60
+msgid "Not issued"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:71
+#: build/checkout-block.js:1
+msgid "Factura"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:74
+#: build/checkout-block.js:1
+msgid "Boleta"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:128
+msgid "An emission is already in progress for this order."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-facturalo-wc-emitter.php:241
+#, php-format
+msgid "Facturalo.pe: emission failed. %s"
+msgstr ""
+
+#. translators: 1: series-correlativo, 2: SUNAT state, 3: message.
+#: includes/class-facturalo-wc-emitter.php:289
+#, php-format
+msgid "Facturalo.pe: %1$s issued. State: %2$s. %3$s"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:324
+msgid "This order has no Facturalo.pe document yet."
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:398
+msgid "Working..."
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:399
+msgid "Done."
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:400
+msgid "The request failed. Please try again."
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:441
+msgid "Status"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:449
+msgid "Not issued yet."
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:454
+msgid "Download PDF"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:459
+msgid "Issue now"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:472
+msgid "Technical detail (Postman)"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:474
+msgid "Header"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:477
+msgid "Payload sent"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:481
+msgid "Response"
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:499
+#: includes/class-facturalo-wc-settings-page.php:448
+msgid "Not allowed."
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:504
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-facturalo-wc-emitter.php:517
+msgid "Document issued."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:89
+msgid "Documents"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:187
+msgid "Automatically issues the SUNAT electronic boleta or factura when an order changes to the status you choose. Order data is sent to Facturalo.pe to generate the document."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:190
+msgid "Changes saved."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:193
+msgid "Automatic emission is enabled but no API key is set for the current environment. No document will be issued until you enter one."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:197
+msgid "Your Checkout page does not use the WooCommerce Checkout block, so customers will not see the boleta/factura fields."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:205
+msgid "Facturalo.pe connection"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:209
+msgid "Automatic emission"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:210
+msgid "Issue the boleta or factura when the order reaches the status set below."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:218
+msgid "Test (Demo) - sk_test_ key"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:219
+msgid "Production - sk_live_ key"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:222
+msgid "Use \"Test\" while you validate the integration. In \"Production\" the documents are sent to SUNAT for real. Each environment uses its own key and its own numbering."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:227
+msgid "API URL"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:229
+msgid "Leave it as https://api.facturalo.pe unless you use your own server. Only https:// URLs are accepted; any other value is replaced by the default."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:235
+msgid "API key - Test"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:237
+msgid "Token starting with sk_test_. Get it from your Facturalo.pe dashboard."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:243
+msgid "API key - Production"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:245
+msgid "Token starting with sk_live_. Only used when the environment is \"Production\"."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:251
+msgid "Issue when the order is"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:254
+msgid "Usually \"Completed\". The document is generated only once per order."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:260
+msgid "Series and numbering"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:262
+msgid "This plugin keeps the numbering (correlativo), starting at 1. Use series reserved for the store (for example FF01 / BB01 in test) so you do not clash with documents issued from another system."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:265
+msgid "Factura series (Test)"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:266
+msgid "Boleta series (Test)"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:267
+msgid "Factura series (Production)"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:268
+msgid "Boleta series (Production)"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:273
+msgid "Taxes and options"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:277
+msgid "IGV"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:279
+msgid "Company rate in Facturalo.pe (recommended)"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:280
+msgid "Restaurants and hotels: 10.5% in 2026, 15% in 2027"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:283
+msgid "The company rate is 18% unless you change it in Facturalo.pe, under Companies > IGV."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:293
+#: includes/class-facturalo-wc-settings-page.php:299
+msgid "IGV type"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:296
+msgid "How IGV affects each product. For a normal sale: \"Gravado - Operacion onerosa\"."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:299
+msgid "SUNAT catalog 07 code. 10 = Gravado - Operacion onerosa."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:305
+#: includes/class-facturalo-wc-settings-page.php:311
+msgid "SUNAT operation type"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:308
+msgid "For an online store it is almost always \"Venta interna\"."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:311
+msgid "Operation code. 0101 = Venta interna."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:316
+msgid "E-mail the PDF to the customer"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:317
+msgid "Facturalo.pe will e-mail the document to the order address, in addition to the link shown in \"My account\"."
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:324
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-facturalo-wc-settings-page.php:326
+msgid "View issued documents"
+msgstr ""
+
+#: build/checkout-block-editor.js:1
+#: build/checkout-block.js:1
+msgid "Document information"
+msgstr ""
+
+#: build/checkout-block-editor.js:1
+msgid "The customer will choose boleta or factura and enter their DNI or RUC during checkout."
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "The RUC is required and must have 11 digits."
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "The business name is required."
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "The fiscal address is required."
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "The DNI is required and must have 8 digits."
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "Receipt type"
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "DNI"
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "The DNI is required."
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "The DNI must have 8 digits."
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "RUC"
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "The RUC is required."
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "The RUC must have 11 digits."
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "Business name"
+msgstr ""
+
+#: build/checkout-block.js:1
+msgid "Fiscal address"
+msgstr ""
+
+#: build/checkout-block/block.json
+msgctxt "block title"
+msgid "Document information (Facturalo.pe)"
+msgstr ""
+
+#: build/checkout-block/block.json
+msgctxt "block description"
+msgid "Lets the customer choose boleta or factura and enter their DNI or RUC."
+msgstr ""
+
+#: build/checkout-block/block.json
+msgctxt "block keyword"
+msgid "woocommerce"
+msgstr ""
+
+#: build/checkout-block/block.json
+msgctxt "block keyword"
+msgid "checkout"
+msgstr ""
+
+#: build/checkout-block/block.json
+msgctxt "block keyword"
+msgid "facturalo"
+msgstr ""
+
+#: build/checkout-block/block.json
+msgctxt "block keyword"
+msgid "sunat"
+msgstr ""
+
+#: build/checkout-block/block.json
+msgctxt "block keyword"
+msgid "factura"
+msgstr ""
+
+#: build/checkout-block/block.json
+msgctxt "block keyword"
+msgid "boleta"
+msgstr ""

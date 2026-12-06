@@ -1,0 +1,14 @@
+{
+  "name": "facturalo-pe-for-woocommerce-blocks",
+  "version": "1.0.5",
+  "description": "Checkout block for Facturalo for WooCommerce",
+  "private": true,
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start"
+  },
+  "devDependencies": {
+    "@wordpress/dependency-extraction-webpack-plugin": "^6.57.0",
+    "@wordpress/scripts": "^30.7.0"
+  }
+}
